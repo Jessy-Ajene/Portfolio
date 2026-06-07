@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Jessica Ajene | Software Engineer</title>
+        <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <!-- NAV -->
+        <nav>
+            <div class="nav-logo">JESSICA AJENE<span>_</span></div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+
+            <!-- HERO -->
+            <section id="hero" style="padding-top:0; padding-bottom:0; max-width:100%;">
+                <div class="hero-inner">
+                    <div class="prompt-line"><span>~/portfolio</span> $ whoami</div>
+                    <h1 class="hero-name">JESSICA AJENE</h1>
+                    <div class="hero-role">Software Engineer</div>
+                    <p class="hero-bio">
+                        Building robust, scalable systems from the ground up. I write clean code, debug with intention, and ship things that work. <span class="cursor"></span>
+                    </p>
+                    <div class="hero-btns">
+                        <a class="btn" href="#projects">view projects</a>
+                        <a class="btn secondary" href="#contact">Get in touch</a>
+                        <a class="btn secondary" href="#">download cv</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <div class="stat-num">4+</div>
+                            <div class="stat-label">years experience</div>
+                        </div>
+                        <div>
+                            <div class="stat-num">12</div>
+                            <div class="stat-label">projects</div>
+                        </div>
+                        <div>
+                            <div class="stat-num">6</div>
+                            <div class="stat-label">certs</div>
+                        </div>
+                        <div>
+                            <div class="stat-num">∞</div>
+                            <div class="stat-label">cups of coffee</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- ABOUT -->
+            <section id="about">
+                <div class="section-tag">$ cat about.txt</div>
+                <h2 class="section-title">About Me</h2>
+
+                <div class="profile-photo-wrap">
+                    <!--
+                    Replace the placeholder below with your actual photo:
+                        <img class="profile-photo" src="images/photo.jpg" alt="Jessy" />
+                    Then delete the placeholder div.
+                    -->
+                    <div class="profile-photo-placeholder">
+                        <span class="ph-icon">◉</span>
+                        <span class="ph-label">your photo<br/>here</span>
+                    </div>
+                    <div class="profile-name-tag">JESSY_</div>
+                </div>
+
+                <div class="terminal-box">
+                    <div class="terminal-box-body">
+                        <p>Hi, I'm <span class="hl">Jessica Ajene</span> — a Software Engineer with a passion for solving complex problems through elegant code. I specialize in <span class="hl-amber">backend systems</span>, <span class="hl-amber">APIs</span>, and <span class="hl-amber">cloud infrastructure</span>.</p>
+                        <p>When I'm not pushing commits, I'm exploring open-source projects, experimenting with new tech stacks, or mentoring fellow developers. I believe in writing code that humans can read, not just machines.</p>
+                        <p>Currently based in <span class="hl-cyan">Abuja, Nigeria</span> — open to remote opportunities worldwide.</p>
+                    </div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-skills-box">
+                        <div class="skill-label">Languages</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="about-skills-box">
+                    <div class="skill-label">Frameworks</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">FastAPI</span>
+                    </div>
+                </div>
+                <div class="about-skills-box">
+                    <div class="skill-label">Tools & Cloud</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+                <div class="about-skills-box">
+                    <div class="skill-label">Practices</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">TDD</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Agile</span>
+                        <span class="skill-tag">Microservices</span>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- EXPERIENCE -->
+            <section id="experience">
+                <div class="section-tag">$ git log --experience</div>
+                <h2 class="section-title">Experience</h2>
+
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <div class="exp-role">Junior Software Engineer</div>
+                        <div class="exp-company">Tech Company Ltd &nbsp;·&nbsp; Full-time</div>
+                    </div>
+                    <div class="exp-date">JAN 2023 — PRESENT</div>
+                    <ul class="exp-desc">
+                        <li>Led the redesign of the core API layer, reducing average response time by 40%.</li>
+                        <li>Architected and shipped a microservices migration for a monolith serving 100K+ users.</li>
+                        <li>Mentored 3 junior engineers and introduced code review standards across the team.</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <div class="exp-role">Software Engineer</div>
+                        <div class="exp-company">Startup Corp &nbsp;·&nbsp; Full-time</div>
+                    </div>
+                    <div class="exp-date">MAR 2021 — DEC 2022</div>
+                    <ul class="exp-desc">
+                        <li>Built RESTful APIs used by mobile and web clients, integrated with third-party payment systems.</li>
+                        <li>Deployed containerized services on AWS ECS with CI/CD pipelines via GitHub Actions.</li>
+                        <li>Contributed to a React dashboard that visualized real-time data for operations teams.</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <div class="exp-role">Junior Developer</div>
+                        <div class="exp-company">Agency XYZ &nbsp;·&nbsp; Contract</div>
+                    </div>
+                    <div class="exp-date">JUN 2020 — FEB 2021</div>
+                    <ul class="exp-desc">
+                        <li>Developed and maintained client websites using Django and React.</li>
+                        <li>Wrote unit and integration tests, achieving 85%+ code coverage on key modules.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- PROJECTS -->
+            <section id="projects">
+                <div class="section-tag">$ ls ./projects</div>
+                <h2 class="section-title">Projects</h2>
+
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <div class="project-num">01</div>
+                        <div class="project-name">DevLink API</div>
+                        <p class="project-desc">A RESTful API for developer profile management with JWT auth, rate limiting, and Swagger docs. Built for scale with PostgreSQL and Redis caching.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">FastAPI</span>
+                            <span class="project-tag">PostgreSQL</span>
+                            <span class="project-tag">Redis</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">02</div>
+                        <div class="project-name">CloudWatch CLI</div>
+                        <p class="project-desc">A terminal tool for monitoring AWS CloudWatch metrics in real-time. Supports multi-account setups and threshold alerting via Slack webhooks.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">AWS SDK</span>
+                            <span class="project-tag">Click</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">03</div>
+                        <div class="project-name">TaskFlow Board</div>
+                        <p class="project-desc">A kanban-style project management web app with drag-and-drop, real-time collaboration via WebSockets, and role-based access control.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">Socket.io</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">04</div>
+                        <div class="project-name">SecureScan</div>
+                        <p class="project-desc">An open-source static analysis tool that scans Python codebases for common security vulnerabilities, generating detailed HTML reports.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">AST</span>
+                            <span class="project-tag">Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">05</div>
+                        <div class="project-name">NairaLedger</div>
+                        <p class="project-desc">A personal finance tracker for the Nigerian market. Supports multi-currency budgeting, spending insights, and CSV export. PWA-enabled.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">TypeScript</span>
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">SQLite</span>
+                            <span class="project-tag">PWA</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-num">06</div>
+                        <div class="project-name">Datacrawler</div>
+                        <p class="project-desc">A configurable async web scraper with proxy rotation, anti-bot bypass strategies, and structured output to JSON or a database sink.</p>
+                        <div class="project-stack">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Playwright</span>
+                            <span class="project-tag">asyncio</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="#">[live demo]</a>
+                            <a class="project-link gh" href="#">[github]</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- EDUCATION -->
+            <section id="education">
+                <div class="section-tag">$ cat education.json</div>
+                <h2 class="section-title">Education</h2>
+
+                <div class="edu-item">
+                    <div class="edu-year">2024–present</div>
+                    <div class="edu-body">
+                        <div class="edu-degree">B.Sc. Computer Science</div>
+                        <div class="edu-school">Nile University of Nigeria, FCT, Abuja, Nigeria</div>
+                        <div class="edu-detail">First Class Honours · GPA 4.7/5.0 · Best Graduating Student, Dept. of Computer Science</div>
+                    </div>
+                </div>
+
+                <div class="edu-item">
+                    <div class="edu-year">2028</div>
+                    <div class="edu-body">
+                        <div class="edu-degree">Software Engineering Bootcamp</div>
+                        <div class="edu-school">ALT School Africa</div>
+                        <div class="edu-detail">Intensive 6-month program focused on full-stack development & cloud engineering</div>
+                    </div>
+                </div>
+
+            </section>
+
+            <hr class="divider">
+
+            <!-- CERTIFICATIONS -->
+            <section id="certifications">
+                <div class="section-tag">$ verify --certs</div>
+                <h2 class="section-title">Certifications</h2>
+
+                <div class="certs-grid">
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">AWS Certified Solutions Architect</div>
+                            <div class="cert-issuer">Amazon Web Services</div>
+                            <div class="cert-date">ISSUED: 2023</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">Google Professional Cloud Developer</div>
+                            <div class="cert-issuer">Google Cloud</div>
+                            <div class="cert-date">ISSUED: 2022</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">Certified Kubernetes Administrator</div>
+                            <div class="cert-issuer">Cloud Native Computing Foundation</div>
+                            <div class="cert-date">ISSUED: 2023</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">Meta Backend Developer</div>
+                            <div class="cert-issuer">Meta / Coursera</div>
+                            <div class="cert-date">ISSUED: 2022</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">Python for Data Science & AI</div>
+                            <div class="cert-issuer">IBM / Coursera</div>
+                            <div class="cert-date">ISSUED: 2021</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">◈</div>
+                        <div>
+                            <div class="cert-name">GitHub Actions CI/CD</div>
+                            <div class="cert-issuer">GitHub</div>
+                            <div class="cert-date">ISSUED: 2023</div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- CONTACT -->
+            <section id="contact">
+                <div class="section-tag">$ ping jessy</div>
+                <h2 class="section-title">Get In Touch</h2>
+
+                <div class="terminal-box">
+                    <div class="terminal-box-body">
+                        <div class="contact-line">
+                            <span class="contact-key">email</span>
+                            <span class="contact-val"><a href="mailto:jessy@example.com">jessy@example.com</a></span>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-key">github</span>
+                            <span class="contact-val"><a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></span>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-key">linkedin</span>
+                            <span class="contact-val"><a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></span>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-key">twitter</span>
+                            <span class="contact-val"><a href="https://twitter.com/yourhandle" target="_blank">@yourhandle</a></span>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-key">location</span>
+                            <span class="contact-val">Abuja, Nigeria 🌍 · Open to remote</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top:2rem;">
+                    <a class="btn" href="mailto:jessy@example.com">send message</a>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+        <p>jessy · software engineer · built with &lt;terminal_vibes /&gt; · © 2026</p>
+        </footer>
+
+        <script src="main.js"></script>
+    </body>
+</html>
